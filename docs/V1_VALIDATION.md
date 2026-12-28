@@ -6,7 +6,7 @@ Local checks on 2026-09-11 for CraftGPT `1.0.0`, built outside OneDrive with the
 
 Minecraft **26.1.2** is the active development target. Both baseline Fabric dependencies and the pinned current profile passed compilation, tests and production JAR checks. Each profile ran **221 tests: 220 passed, one intentionally skipped**. The portable preview passed all **six** offline checks.
 
-Routine CI is configured for these two primary profiles. This local record does not claim a remote CI result; consult [GitHub Actions](https://github.com/LivingPixel-pixel/CraftGPT/actions) for current run status.
+Routine CI is configured for these two primary profiles. This local record does not claim a remote CI result; consult [GitHub Actions](https://github.com/KendeRethelyi/CraftGPT/actions) for current run status.
 
 ## Prepared major release ports
 

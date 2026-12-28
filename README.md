@@ -7,9 +7,9 @@
 <p align="center"><strong>Describe a build. Preview it. Make it part of your world.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/LivingPixel-pixel/CraftGPT/releases/tag/v1.0.0">Download v1 prerelease</a> &middot;
+  <a href="https://github.com/KendeRethelyi/CraftGPT/releases/tag/v1.0.0">Download v1 prerelease</a> &middot;
   <a href="#getting-started">Install and set up</a> &middot;
-  <a href="https://github.com/LivingPixel-pixel/CraftGPT/issues">Report a bug</a> &middot;
+  <a href="https://github.com/KendeRethelyi/CraftGPT/issues">Report a bug</a> &middot;
   <a href="docs/RELEASE_1.0.0.md">Release notes</a>
 </p>
 
@@ -47,7 +47,7 @@ The model chooses the materials. Local code expands geometry and checks the resu
 
 You need Minecraft Java Edition **26.1.2**, Fabric Loader **0.19.3 or newer**, and Fabric API. The current build uses Fabric API **0.154.0+26.1.2** and Java **25**.
 
-1. Download the CraftGPT JAR for your exact Minecraft version from [the v1 prerelease](https://github.com/LivingPixel-pixel/CraftGPT/releases/tag/v1.0.0). Minecraft 26.1.2 is the primary build; the other files are experimental major-release ports.
+1. Download the CraftGPT JAR for your exact Minecraft version from [the v1 prerelease](https://github.com/KendeRethelyi/CraftGPT/releases/tag/v1.0.0). Minecraft 26.1.2 is the primary build; the other files are experimental major-release ports.
 2. Put it and the matching Fabric API JAR in your Minecraft instance's `mods` folder. Remove any older CraftGPT JAR first.
 3. Launch Fabric and open a test world. For a dedicated server, install CraftGPT and Fabric API on both the server and client. Server permissions still apply.
 4. Run `/craftgpt book` and right-click the CraftBook.

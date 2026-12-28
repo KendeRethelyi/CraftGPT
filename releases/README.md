@@ -1,6 +1,6 @@
 # Release artifacts
 
-Download the current JAR from [GitHub Releases](https://github.com/LivingPixel-pixel/CraftGPT/releases).
+Download the current JAR from [GitHub Releases](https://github.com/KendeRethelyi/CraftGPT/releases).
 
 Local builds are stored in version-specific folders:
 

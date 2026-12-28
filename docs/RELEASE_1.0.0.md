@@ -19,13 +19,13 @@ Install exactly one CraftGPT JAR matching your Minecraft version, together with 
 
 | Minecraft | CraftGPT download | Java | Fabric Loader minimum | Fabric API baseline |
 |---|---|---|---|---|
-| **26.1.2, primary** | [CraftGPT-1.0.0-mc26.1.2.jar](https://github.com/LivingPixel-pixel/CraftGPT/releases/download/v1.0.0/CraftGPT-1.0.0-mc26.1.2.jar) | **25** | **0.19.3** | **0.154.0+26.1.2** |
-| 1.20.1 | [CraftGPT-1.0.0-mc1.20.1.jar](https://github.com/LivingPixel-pixel/CraftGPT/releases/download/v1.0.0/CraftGPT-1.0.0-mc1.20.1.jar) | 21 | 0.18.4 | 0.92.12+1.20.1 |
-| 1.21.1 | [CraftGPT-1.0.0-mc1.21.1.jar](https://github.com/LivingPixel-pixel/CraftGPT/releases/download/v1.0.0/CraftGPT-1.0.0-mc1.21.1.jar) | 21 | 0.18.4 | 0.116.17+1.21.1 |
-| 1.21.11 | [CraftGPT-1.0.0-mc1.21.11.jar](https://github.com/LivingPixel-pixel/CraftGPT/releases/download/v1.0.0/CraftGPT-1.0.0-mc1.21.11.jar) | 21 | 0.18.4 | 0.141.6+1.21.11 |
-| 26.1 | [CraftGPT-1.0.0-mc26.1.jar](https://github.com/LivingPixel-pixel/CraftGPT/releases/download/v1.0.0/CraftGPT-1.0.0-mc26.1.jar) | 25 | 0.19.3 | 0.154.0+26.1.2 |
-| 26.1.1 | [CraftGPT-1.0.0-mc26.1.1.jar](https://github.com/LivingPixel-pixel/CraftGPT/releases/download/v1.0.0/CraftGPT-1.0.0-mc26.1.1.jar) | 25 | 0.19.3 | 0.154.0+26.1.2 |
-| 26.2 | [CraftGPT-1.0.0-mc26.2.jar](https://github.com/LivingPixel-pixel/CraftGPT/releases/download/v1.0.0/CraftGPT-1.0.0-mc26.2.jar) | 25 | 0.19.3 | 0.160.0+26.2 |
+| **26.1.2, primary** | [CraftGPT-1.0.0-mc26.1.2.jar](https://github.com/KendeRethelyi/CraftGPT/releases/download/v1.0.0/CraftGPT-1.0.0-mc26.1.2.jar) | **25** | **0.19.3** | **0.154.0+26.1.2** |
+| 1.20.1 | [CraftGPT-1.0.0-mc1.20.1.jar](https://github.com/KendeRethelyi/CraftGPT/releases/download/v1.0.0/CraftGPT-1.0.0-mc1.20.1.jar) | 21 | 0.18.4 | 0.92.12+1.20.1 |
+| 1.21.1 | [CraftGPT-1.0.0-mc1.21.1.jar](https://github.com/KendeRethelyi/CraftGPT/releases/download/v1.0.0/CraftGPT-1.0.0-mc1.21.1.jar) | 21 | 0.18.4 | 0.116.17+1.21.1 |
+| 1.21.11 | [CraftGPT-1.0.0-mc1.21.11.jar](https://github.com/KendeRethelyi/CraftGPT/releases/download/v1.0.0/CraftGPT-1.0.0-mc1.21.11.jar) | 21 | 0.18.4 | 0.141.6+1.21.11 |
+| 26.1 | [CraftGPT-1.0.0-mc26.1.jar](https://github.com/KendeRethelyi/CraftGPT/releases/download/v1.0.0/CraftGPT-1.0.0-mc26.1.jar) | 25 | 0.19.3 | 0.154.0+26.1.2 |
+| 26.1.1 | [CraftGPT-1.0.0-mc26.1.1.jar](https://github.com/KendeRethelyi/CraftGPT/releases/download/v1.0.0/CraftGPT-1.0.0-mc26.1.1.jar) | 25 | 0.19.3 | 0.154.0+26.1.2 |
+| 26.2 | [CraftGPT-1.0.0-mc26.2.jar](https://github.com/KendeRethelyi/CraftGPT/releases/download/v1.0.0/CraftGPT-1.0.0-mc26.2.jar) | 25 | 0.19.3 | 0.160.0+26.2 |
 
 **The 1.20.1 build also requires Java 21**, even though Minecraft 1.20.1 normally supports Java 17. These are Fabric builds for Minecraft Java Edition, not Forge, NeoForge or Bedrock builds.
 
@@ -39,7 +39,7 @@ Every JAR has an attached `.sha256` file. `SHA256SUMS.txt` lists all seven JAR c
 - Other targets: 221 tests each, with 220 passing and one intentional skip.
 - Six portable-preview checks passed.
 
-The non-primary targets were tested with their baseline Fabric dependencies. Their current Fabric comparison profiles have not completed the full matrix. See the [validation record](https://github.com/LivingPixel-pixel/CraftGPT/blob/v1.0.0/docs/V1_VALIDATION.md) for scope and remaining checks.
+The non-primary targets were tested with their baseline Fabric dependencies. Their current Fabric comparison profiles have not completed the full matrix. See the [validation record](https://github.com/KendeRethelyi/CraftGPT/blob/v1.0.0/docs/V1_VALIDATION.md) for scope and remaining checks.
 
 ## Known limitations
 
@@ -47,4 +47,4 @@ Generated block entities, including working beds, chests and furnaces, remain un
 
 Prompts, selected block context and visual-review images are sent through the generation provider you select. Keep API keys and private request files out of bug reports.
 
-Report problems through [GitHub Issues](https://github.com/LivingPixel-pixel/CraftGPT/issues), including Minecraft, Fabric Loader, Fabric API, Java and CraftGPT versions, plus a small reproduction example.
+Report problems through [GitHub Issues](https://github.com/KendeRethelyi/CraftGPT/issues), including Minecraft, Fabric Loader, Fabric API, Java and CraftGPT versions, plus a small reproduction example.

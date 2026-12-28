@@ -2,7 +2,7 @@
 
 ## Primary v1 development
 
-CraftGPT v1 uses **Minecraft Java 26.1.2 with Fabric** as its primary development target. Features, small improvements and fixes are developed and released there. Version `1.0.0` is an [experimental prerelease](https://github.com/LivingPixel-pixel/CraftGPT/releases/tag/v1.0.0), published without extensive in-game testing. The version number is not a stability guarantee.
+CraftGPT v1 uses **Minecraft Java 26.1.2 with Fabric** as its primary development target. Features, small improvements and fixes are developed and released there. Version `1.0.0` is an [experimental prerelease](https://github.com/KendeRethelyi/CraftGPT/releases/tag/v1.0.0), published without extensive in-game testing. The version number is not a stability guarantee.
 
 The [v1 validation record](V1_VALIDATION.md) lists the completed automated checks and remaining release checks.
 
